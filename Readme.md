@@ -13,7 +13,16 @@ Guide to setup the project
 | :---: | :---: |
 | ![Login](./screenshots/5.png) | ![Register](./screenshots/2.png) |
 
+
 ---
+
+## Live Demo
+
+If you want to see the application in action, check out the live demo video:
+[**Watch Live Demo**](https://drive.google.com/file/d/18Nyw6yrpoWy-SooghFv_sv33ll1KQyO-/view?usp=sharing)
+
+---
+
 
 ##  Getting Started
 
